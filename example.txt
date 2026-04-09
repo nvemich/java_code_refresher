@@ -1,0 +1,8 @@
+this is a test file
+I want to read lines
+my
+name
+is 
+nikki
+
+   
